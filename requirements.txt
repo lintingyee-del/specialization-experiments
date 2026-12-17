@@ -1,0 +1,9 @@
+transformers==4.57.3
+peft==0.17.1
+accelerate==1.11.0
+huggingface-hub==0.36.0
+safetensors==0.6.2
+numpy==1.26.4
+pyarrow==18.1.0
+pandas==2.2.3
+requests>=2.32,<3
